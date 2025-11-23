@@ -1,0 +1,1 @@
+![Yapılacaklar Listesi](img/yapilacaklar-listesi.png)
